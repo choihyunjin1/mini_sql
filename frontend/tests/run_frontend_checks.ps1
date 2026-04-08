@@ -32,6 +32,8 @@ $requiredSnippets = @(
     'INSERT 데모'
     'SELECT * 데모'
     'SELECT 컬럼 데모'
+    'SQL 실행'
+    '샘플 데이터 채우기'
     'engine/db/users.csv'
     'engine\sql_processor.exe'
 )

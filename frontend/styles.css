@@ -443,6 +443,27 @@ body.autorun-mode .editor-label {
     padding: 8px 10px 0;
 }
 
+.editor-actions {
+    padding: 10px 14px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.editor-hint {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.editor-hint code {
+    color: #d8e4ef;
+}
+
+body.autorun-mode .editor-actions {
+    display: none;
+}
+
 #sql-editor {
     margin: 10px 14px 14px;
     width: calc(100% - 28px);
@@ -905,6 +926,11 @@ body.autorun-mode .status-bar {
         width: 100%;
         flex-direction: column;
         align-items: stretch;
+    }
+
+    .editor-actions {
+        align-items: stretch;
+        flex-direction: column;
     }
 
     .run-command {

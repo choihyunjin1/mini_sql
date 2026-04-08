@@ -48,6 +48,14 @@
 - [INSERT 자동 시연](http://localhost:8000/frontend/?sample=insert&autorun=1)
 - [SELECT 자동 시연](http://localhost:8000/frontend/?sample=selectAll&autorun=1)
 
+일반 모드에서는 프론트에 직접 SQL을 입력해서:
+
+- `SQL 실행`
+- `샘플 데이터 채우기`
+- `Ctrl+Enter`
+
+로 수동 실행도 가능합니다.
+
 ## 빌드
 
 직접 다시 빌드하려면:

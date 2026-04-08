@@ -25,6 +25,8 @@ const timelineDefinitions = [
 
 const els = {
     editor: document.getElementById("sql-editor"),
+    runSqlButton: document.getElementById("run-sql"),
+    seedDbButton: document.getElementById("seed-db"),
     insertDemoButton: document.getElementById("show-insert"),
     selectAllDemoButton: document.getElementById("show-select-all"),
     selectColumnsDemoButton: document.getElementById("show-select-columns"),
@@ -625,10 +627,18 @@ function runSelectColumnsDemo() {
 }
 
 function bindEvents() {
+    els.runSqlButton.addEventListener("click", runVisualization);
+    els.seedDbButton.addEventListener("click", seedDatabase);
     els.insertDemoButton.addEventListener("click", runInsertDemo);
     els.selectAllDemoButton.addEventListener("click", runSelectAllDemo);
     els.selectColumnsDemoButton.addEventListener("click", runSelectColumnsDemo);
     els.resetButton.addEventListener("click", resetDatabase);
+    els.editor.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" && event.ctrlKey) {
+            event.preventDefault();
+            runVisualization();
+        }
+    });
 }
 
 function applyQueryParams() {
