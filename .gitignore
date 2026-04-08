@@ -1,0 +1,5 @@
+engine/*.obj
+engine/tests/*_output.txt
+
+# Python static server cache
+__pycache__/
